@@ -1,2 +1,9 @@
 1. [테마파크직원](https://github.com/rfwcoffee/coffeehelper/wiki#1-%ED%85%8C%EB%A7%88%ED%8C%8C%ED%81%AC-%EC%A7%81%EC%9B%90)
-2. 
+2. [카페 배치](https://github.com/rfwcoffee/coffeehelper/wiki#2-%EC%B9%B4%ED%8E%98-%EB%B0%B0%EC%B9%98)
+3. [연구 우선순위](https://github.com/rfwcoffee/coffeehelper/wiki#3-%EC%97%B0%EA%B5%AC-%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84)
+4. [과금 추천](https://github.com/rfwcoffee/coffeehelper/wiki#4-%EA%B3%BC%EA%B8%88-%EC%B6%94%EC%B2%9C)
+5. [온에어 트럭 얻기](https://github.com/rfwcoffee/coffeehelper/wiki#5-%EC%98%A8%EC%97%90%EC%96%B4-%ED%8A%B8%EB%9F%AD-%EC%96%BB%EA%B8%B0)
+6. [힐다 트레이닝](https://github.com/rfwcoffee/coffeehelper/wiki#6-%ED%9E%90%EB%8B%A4-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D)
+7. [에피소드 공략](https://github.com/rfwcoffee/coffeehelper/wiki#7-%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C-%EA%B3%B5%EB%9E%B5)
+8. [기타팁](https://github.com/rfwcoffee/coffeehelper/wiki#8-%EA%B8%B0%ED%83%80%ED%8C%81)
+9. [5시장 계산기](https://github.com/rfwcoffee/coffeehelper/wiki#9-5%EC%8B%9C%EC%9E%A5-%EA%B3%84%EC%82%B0%EA%B8%B0)
